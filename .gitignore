@@ -1,0 +1,34 @@
+# Credentials and secrets
+.credentials/
+*.json
+!contact_whitelist.json
+!ecosystem.config.js
+
+# State files
+.gmail_state.json
+.whatsapp_state.json
+.file_hashes.json
+
+# WhatsApp browser context
+.whatsapp_context/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Logs
+*.log
+Logs/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+package-lock.json
